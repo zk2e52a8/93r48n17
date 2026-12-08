@@ -3,147 +3,249 @@
 	"title": "Olympus - Nuevos capítulos",
 	"items": [
 		{
+			"id": "El Invencible Mumu [Capítulo 9]",
+			"title": "El Invencible Mumu [Capítulo 9]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-invencible-mumu/capitulo/9",
+			"date_published": "2026-12-08T23:19:30.000Z"
+		},
+		{
+			"id": "Instructor Estelar Maestro Baek [Capítulo 172]",
+			"title": "Instructor Estelar Maestro Baek [Capítulo 172]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-instructor-estelar-maestro-baek-20261208-080458043/capitulo/172",
+			"date_published": "2026-12-08T23:04:46.000Z"
+		},
+		{
+			"id": "Juicio del infierno [Capítulo 16]",
+			"title": "Juicio del infierno [Capítulo 16]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-juicio-del-infierno/capitulo/16",
+			"date_published": "2026-12-08T22:27:43.000Z"
+		},
+		{
+			"id": "Rey usurero de Murim [Capítulo 30.2]",
+			"title": "Rey usurero de Murim [Capítulo 30.2]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-rey-usurero-de-murim-20261208-080535311/capitulo/30.2",
+			"date_published": "2026-12-08T20:58:51.000Z"
+		},
+		{
+			"id": "El Ascenso del Caballero Errante [Capítulo 70]",
+			"title": "El Ascenso del Caballero Errante [Capítulo 70]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-ascenso-del-caballero-errante/capitulo/70",
+			"date_published": "2026-12-08T20:54:48.000Z"
+		},
+		{
+			"id": "El Regresor y la Santa Ciega [Capítulo 29]",
+			"title": "El Regresor y la Santa Ciega [Capítulo 29]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-regresor-y-la-santa-ciega/capitulo/29",
+			"date_published": "2026-12-08T20:36:33.000Z"
+		},
+		{
+			"id": "Guerrero Cyberpunk [Capítulo 13]",
+			"title": "Guerrero Cyberpunk [Capítulo 13]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-guerrero-cyberpunk/capitulo/13",
+			"date_published": "2026-12-08T16:58:38.000Z"
+		},
+		{
+			"id": "Reencarnado [Capítulo 163]",
+			"title": "Reencarnado [Capítulo 163]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-reencarnado-20261208-080442605/capitulo/163",
+			"date_published": "2026-12-08T16:12:18.000Z"
+		},
+		{
+			"id": "El Rebelde de la Noble Familia Tiránica [Capítulo 52]",
+			"title": "El Rebelde de la Noble Familia Tiránica [Capítulo 52]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-rebelde-de-la-noble-familia-tiranica/capitulo/52",
+			"date_published": "2026-12-08T16:11:40.000Z"
+		},
+		{
+			"id": "Electricidad [Capítulo 430]",
+			"title": "Electricidad [Capítulo 430]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-electricidad-20261208-080520336/capitulo/430",
+			"date_published": "2026-12-08T16:05:28.000Z"
+		},
+		{
+			"id": "Solo Swordmaster [Capítulo 30]",
+			"title": "Solo Swordmaster [Capítulo 30]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-solo-swordmaster/capitulo/30",
+			"date_published": "2026-12-08T15:03:39.000Z"
+		},
+		{
+			"id": "El Mago Devorador de Talentos [Capítulo 153]",
+			"title": "El Mago Devorador de Talentos [Capítulo 153]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-mago-20-225-devorador-de-talentos13424/capitulo/153",
+			"date_published": "2026-12-08T14:45:36.000Z"
+		},
+		{
+			"id": "El Regreso del Espadachín Oscuro [Capítulo 77]",
+			"title": "El Regreso del Espadachín Oscuro [Capítulo 77]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-regreso-del-espadachin-oscuro/capitulo/77",
+			"date_published": "2026-12-08T14:45:15.000Z"
+		},
+		{
+			"id": "Maestro de la espada devorador de espadas [Capítulo 58]",
+			"title": "Maestro de la espada devorador de espadas [Capítulo 58]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-maestro-de-la-espada-devorador-de-espadas-20261208-080529026/capitulo/58",
+			"date_published": "2026-12-08T14:01:24.000Z"
+		},
+		{
+			"id": "El villano loco recupera la cordura [Capítulo 29]",
+			"title": "El villano loco recupera la cordura [Capítulo 29]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-villano-loco-recupera-la-cordura/capitulo/29",
+			"date_published": "2026-12-08T13:57:54.000Z"
+		},
+		{
+			"id": "El Primer Príncipe: La leyenda del canto de la espada [Capítulo 65]",
+			"title": "El Primer Príncipe: La leyenda del canto de la espada [Capítulo 65]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-primer-principe-la-leyenda-del-canto-de-la-espada/capitulo/65",
+			"date_published": "2026-12-08T13:52:00.000Z"
+		},
+		{
+			"id": "Shirone El Infinit0 (Mago infinito) [Capítulo 197]",
+			"title": "Shirone El Infinit0 (Mago infinito) [Capítulo 197]",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-shirone20-225-el22-infinit015551251524131123/capitulo/197",
+			"date_published": "2026-12-08T13:49:44.000Z"
+		},
+		{
 			"id": "El Regreso del Caballero de la Muerte Clase: Apocalipsis [Capítulo 99]",
 			"title": "El Regreso del Caballero de la Muerte Clase: Apocalipsis [Capítulo 99]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-regreso-del-caballero-de-la-muerte-clase-apocalipsis/capitulo/99",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-regreso-del-caballero-de-la-muerte-clase-apocalipsis/capitulo/99",
 			"date_published": "2026-12-08T02:06:02.000Z"
 		},
 		{
 			"id": "Obtuve una Galería en la Naturaleza [Capítulo 17]",
 			"title": "Obtuve una Galería en la Naturaleza [Capítulo 17]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-obtuve-una-galeria-en-la-naturaleza/capitulo/17",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-obtuve-una-galeria-en-la-naturaleza/capitulo/17",
 			"date_published": "2026-12-08T01:09:15.000Z"
 		},
 		{
 			"id": "El gran demonio celestial soberano [Capítulo 76]",
 			"title": "El gran demonio celestial soberano [Capítulo 76]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-gran-demonio-celestial-soberano/capitulo/76",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-gran-demonio-celestial-soberano/capitulo/76",
 			"date_published": "2026-12-08T00:43:16.000Z"
 		},
 		{
 			"id": "Torre sin Fin [Capítulo 261]",
 			"title": "Torre sin Fin [Capítulo 261]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-torre-sin-fin-20261207-080436224/capitulo/261",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-torre-sin-fin-20261208-080436193/capitulo/261",
 			"date_published": "2026-12-07T22:50:50.000Z"
 		},
 		{
 			"id": "Haciendome rico con la caza automatica [Capítulo 32]",
 			"title": "Haciendome rico con la caza automatica [Capítulo 32]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-haciendome-rico-con-la-caza-automatica/capitulo/32",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-haciendome-rico-con-la-caza-automatica/capitulo/32",
 			"date_published": "2026-12-07T21:12:48.000Z"
 		},
 		{
 			"id": "El amigo del Rey Demonio [Capítulo 21]",
 			"title": "El amigo del Rey Demonio [Capítulo 21]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-amigo-del-rey-demonio/capitulo/21",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-amigo-del-rey-demonio/capitulo/21",
 			"date_published": "2026-12-07T21:04:43.000Z"
 		},
 		{
 			"id": "El caballero prodigio de una raza caída [Capítulo 12]",
 			"title": "El caballero prodigio de una raza caída [Capítulo 12]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-caballero-prodigio-de-una-raza-caida/capitulo/12",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-caballero-prodigio-de-una-raza-caida/capitulo/12",
 			"date_published": "2026-12-07T20:50:11.000Z"
 		},
 		{
 			"id": "La aniquilación del Sendero Celestial [Capítulo 29]",
 			"title": "La aniquilación del Sendero Celestial [Capítulo 29]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-la-aniquilacion-del-sendero-celestial/capitulo/29",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-la-aniquilacion-del-sendero-celestial/capitulo/29",
 			"date_published": "2026-12-07T19:28:36.000Z"
 		},
 		{
 			"id": "El Mago de Decima Clase [Capítulo 40]",
 			"title": "El Mago de Decima Clase [Capítulo 40]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-mago-de-decima-clase-20261207-080609226/capitulo/40",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-mago-de-decima-clase-20261208-080533731/capitulo/40",
 			"date_published": "2026-12-07T19:16:56.000Z"
 		},
 		{
 			"id": "Restaurante del mago [Capítulo 163]",
 			"title": "Restaurante del mago [Capítulo 163]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-restaurante-del-mago-20261207-080444036/capitulo/163",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-restaurante-del-mago-20261208-080444214/capitulo/163",
 			"date_published": "2026-12-07T19:14:10.000Z"
 		},
 		{
 			"id": "El Lunático Yerno del Gran Duque del Norte [Capítulo 15]",
 			"title": "El Lunático Yerno del Gran Duque del Norte [Capítulo 15]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-lunatico-yerno-del-gran-duque-del-norte/capitulo/15",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-lunatico-yerno-del-gran-duque-del-norte/capitulo/15",
 			"date_published": "2026-12-07T19:03:32.000Z"
 		},
 		{
 			"id": "El retorno del mago oscuro del alistamiento [Capítulo 90]",
 			"title": "El retorno del mago oscuro del alistamiento [Capítulo 90]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-retorno-del-mago-oscuro-del-alistamiento-20261207-080554687/capitulo/90",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-retorno-del-mago-oscuro-del-alistamiento-20261208-080517932/capitulo/90",
 			"date_published": "2026-12-07T18:50:21.000Z"
 		},
 		{
 			"id": "El Mercenario que Reencarno entre Aristócratas [Capítulo 60]",
 			"title": "El Mercenario que Reencarno entre Aristócratas [Capítulo 60]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-mercenario-que-reencarno-entre-aristocratas-20261207-080603764/capitulo/60",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-mercenario-que-reencarno-entre-aristocratas-20261208-080528189/capitulo/60",
 			"date_published": "2026-12-07T18:32:54.000Z"
 		},
 		{
 			"id": "El Stream del Reencarnado [Capítulo 76]",
 			"title": "El Stream del Reencarnado [Capítulo 76]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-stream-del-reencarnado-20261207-080604759/capitulo/76",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-stream-del-reencarnado-20261208-080529021/capitulo/76",
 			"date_published": "2026-12-07T18:28:44.000Z"
 		},
 		{
 			"id": "El Novato Asesino de Villanos [Capítulo 14]",
 			"title": "El Novato Asesino de Villanos [Capítulo 14]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-novato-asesino-de-villanos/capitulo/14",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-novato-asesino-de-villanos/capitulo/14",
 			"date_published": "2026-12-07T17:40:31.000Z"
 		},
 		{
 			"id": "El regreso del mago del callejón [Capítulo 57]",
 			"title": "El regreso del mago del callejón [Capítulo 57]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-regreso-del-mago-del-callejon-20261207-080603807/capitulo/57",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-regreso-del-mago-del-callejon-20261208-080528195/capitulo/57",
 			"date_published": "2026-12-07T17:23:37.000Z"
 		},
 		{
 			"id": "Amigo de la Infancia del Zenit [Capítulo 118]",
 			"title": "Amigo de la Infancia del Zenit [Capítulo 118]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-amigo-de20-225-e-zenith/capitulo/118",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-amigo-de20-225-e-zenith/capitulo/118",
 			"date_published": "2026-12-07T16:07:20.000Z"
 		},
 		{
 			"id": "No me interesa ser el sucesor; mejor me dedicaré a sanar. [Capítulo 46]",
 			"title": "No me interesa ser el sucesor; mejor me dedicaré a sanar. [Capítulo 46]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-no-me-interesa-ser-el-sucesor-mejor-me-dedicare-a-sanar/capitulo/46",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-no-me-interesa-ser-el-sucesor-mejor-me-dedicare-a-sanar/capitulo/46",
 			"date_published": "2026-12-07T15:34:47.000Z"
 		},
 		{
 			"id": "Oda de los Valientes [Capítulo 19]",
 			"title": "Oda de los Valientes [Capítulo 19]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-oda-de-los-valientes/capitulo/19",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-oda-de-los-valientes/capitulo/19",
 			"date_published": "2026-12-07T15:15:48.000Z"
 		},
 		{
 			"id": "La Regresión Inigualable del Caza Dragones [Capítulo 114]",
 			"title": "La Regresión Inigualable del Caza Dragones [Capítulo 114]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-la-reg10-05-2025del-caza-dragones/capitulo/114",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-la-reg10-05-2025del-caza-dragones/capitulo/114",
 			"date_published": "2026-12-07T14:50:03.000Z"
 		},
 		{
 			"id": "El Dios Marcial que Regresó al nivel 2 [Capítulo 138]",
 			"title": "El Dios Marcial que Regresó al nivel 2 [Capítulo 138]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-dios-marcial-que-regreso-al-nivel-2-20261207-080559895/capitulo/138",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-dios-marcial-que-regreso-al-nivel-2-20261208-080521714/capitulo/138",
 			"date_published": "2026-12-07T14:46:27.000Z"
 		},
 		{
 			"id": "El extra de la novela (remake) [Capítulo 182]",
 			"title": "El extra de la novela (remake) [Capítulo 182]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-ext20-225-ra-de-la-novela-remake13424/capitulo/182",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-ext20-225-ra-de-la-novela-remake13424/capitulo/182",
 			"date_published": "2026-12-07T14:43:38.000Z"
 		},
 		{
 			"id": "El Resucitado no Puede Morir [Capítulo 51]",
 			"title": "El Resucitado no Puede Morir [Capítulo 51]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-resucitado-no-puede-morir-20261207-080608443/capitulo/51",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-resucitado-no-puede-morir-20261208-080533725/capitulo/51",
 			"date_published": "2026-12-07T04:20:34.000Z"
 		},
 		{
 			"id": "Crónicas de un Inmortal [Capítulo 40]",
 			"title": "Crónicas de un Inmortal [Capítulo 40]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-cronicas-de-un-inmortal-20261207-080608803/capitulo/40",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-cronicas-de-un-inmortal-20261208-080533729/capitulo/40",
 			"date_published": "2026-12-07T00:21:07.000Z"
 		},
 		{
@@ -155,19 +257,19 @@
 		{
 			"id": "*El Villano Del Destino [Capítulo 375]",
 			"title": "*El Villano Del Destino [Capítulo 375]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-villan20-225-o-del-destino/capitulo/375",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-villan20-225-o-del-destino/capitulo/375",
 			"date_published": "2026-12-06T23:55:29.000Z"
 		},
 		{
 			"id": "Goblin Inc. [Capítulo 25]",
 			"title": "Goblin Inc. [Capítulo 25]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-goblin-inc-20261207-080609995/capitulo/25",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-goblin-inc-20261208-080534524/capitulo/25",
 			"date_published": "2026-12-06T23:18:08.000Z"
 		},
 		{
 			"id": "El Genio Marcial que lo Recuerda Todo [Capítulo 38]",
 			"title": "El Genio Marcial que lo Recuerda Todo [Capítulo 38]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-genio-marcial-que-lo-recuerda-todo-20261207-080609222/capitulo/38",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-genio-marcial-que-lo-recuerda-todo-20261208-080533738/capitulo/38",
 			"date_published": "2026-12-06T23:15:23.000Z"
 		},
 		{
@@ -179,7 +281,7 @@
 		{
 			"id": "El Rey Supremo de Sichuan [Capítulo 23]",
 			"title": "El Rey Supremo de Sichuan [Capítulo 23]",
-			"url": "https://zonaolympus.gettocaboca.com/series/comic-el-rey-supremo-de-sichuan-20261207-080607680/capitulo/23",
+			"url": "https://zonaolympus.milkchoco.online/series/comic-el-rey-supremo-de-sichuan-20261208-080532064/capitulo/23",
 			"date_published": "2026-12-06T21:51:38.000Z"
 		},
 		{
@@ -2899,108 +3001,6 @@
 			"title": "El Tirano Everblack [Capítulo 195.5]",
 			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-el-tirano-everblack-20261121-080201816/capitulo/195.5",
 			"date_published": "2026-11-21T14:01:14.000Z"
-		},
-		{
-			"id": "El hijo menor del maestro de la espada [Capítulo 222]",
-			"title": "El hijo menor del maestro de la espada [Capítulo 222]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-el-hijo20-225-de-la-espada13424/capitulo/222",
-			"date_published": "2026-11-21T13:40:33.000Z"
-		},
-		{
-			"id": "El Espectro del Desierto Calcinado [Capítulo 33.6]",
-			"title": "El Espectro del Desierto Calcinado [Capítulo 33.6]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-el-espectro-del-desierto-calcinado/capitulo/33.6",
-			"date_published": "2026-11-21T13:05:25.000Z"
-		},
-		{
-			"id": "Realmente no quiero renacer [Capítulo 509]",
-			"title": "Realmente no quiero renacer [Capítulo 509]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-otra-serie-chin10-05-2025encarnacion/capitulo/509",
-			"date_published": "2026-11-21T13:01:54.000Z"
-		},
-		{
-			"id": "Roman Dmitry [Capítulo 212]",
-			"title": "Roman Dmitry [Capítulo 212]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-roman-dmitry-20261121-080207417/capitulo/212",
-			"date_published": "2026-11-21T09:42:00.000Z"
-		},
-		{
-			"id": "Sobreviviendo como un genio con tiempo prestado [Capítulo 99]",
-			"title": "Sobreviviendo como un genio con tiempo prestado [Capítulo 99]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-sobreviviendo-como-un-genio-con-tiempo-prestado-20261121-080157067/capitulo/99",
-			"date_published": "2026-11-21T08:36:49.000Z"
-		},
-		{
-			"id": "Sangre Maldita [Capítulo 109]",
-			"title": "Sangre Maldita [Capítulo 109]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-sangre-maldita-20261121-080157051/capitulo/109",
-			"date_published": "2026-11-21T07:02:15.000Z"
-		},
-		{
-			"id": "Jugador devorador de acero [Capítulo 118]",
-			"title": "Jugador devorador de acero [Capítulo 118]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-jugador-devorador-de-acero-20261121-080147456/capitulo/118",
-			"date_published": "2026-11-21T06:06:49.000Z"
-		},
-		{
-			"id": "Los forajidos (Precuela) [Capítulo 40]",
-			"title": "Los forajidos (Precuela) [Capítulo 40]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-los-forajidos-precuela-20261121-080221220/capitulo/40",
-			"date_published": "2026-11-21T04:31:49.000Z"
-		},
-		{
-			"id": "Guerrero Cyberpunk [Capítulo 6]",
-			"title": "Guerrero Cyberpunk [Capítulo 6]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-guerrero-cyberpunk/capitulo/6",
-			"date_published": "2026-11-21T02:59:53.000Z"
-		},
-		{
-			"id": "Los Breakers [Capítulo 132]",
-			"title": "Los Breakers [Capítulo 132]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-los-breakers-20261121-080215488/capitulo/132",
-			"date_published": "2026-11-21T01:55:17.000Z"
-		},
-		{
-			"id": "Bjorn el bárbaro [Capítulo 170]",
-			"title": "Bjorn el bárbaro [Capítulo 170]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-bjorn-el-barbaro-20261121-080209322/capitulo/170",
-			"date_published": "2026-11-21T01:28:24.000Z"
-		},
-		{
-			"id": "Empiezo con 13 Rasgos Ocultos [Capítulo 55]",
-			"title": "Empiezo con 13 Rasgos Ocultos [Capítulo 55]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-empiezo-con-13-rasgos-ocultos-20261121-080218334/capitulo/55",
-			"date_published": "2026-11-21T01:06:41.000Z"
-		},
-		{
-			"id": "¡Copiando habilidades con Afinidad! [Capítulo 15]",
-			"title": "¡Copiando habilidades con Afinidad! [Capítulo 15]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-copiando-habilidades-con-afinidad/capitulo/15",
-			"date_published": "2026-11-21T00:10:48.000Z"
-		},
-		{
-			"id": "Come y crece [Capítulo 79]",
-			"title": "Come y crece [Capítulo 79]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-come-y-crece-20261121-080212085/capitulo/79",
-			"date_published": "2026-11-20T23:34:05.000Z"
-		},
-		{
-			"id": "Reencarnado [Capítulo 160]",
-			"title": "Reencarnado [Capítulo 160]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-reencarnado-20261121-080151370/capitulo/160",
-			"date_published": "2026-11-20T22:53:13.000Z"
-		},
-		{
-			"id": "Susurros de un Demonio Astuto [Capítulo 16]",
-			"title": "Susurros de un Demonio Astuto [Capítulo 16]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-susurros-de-un-demonio-astuto/capitulo/16",
-			"date_published": "2026-11-20T22:36:34.000Z"
-		},
-		{
-			"id": "Super humanos [Capítulo 258]",
-			"title": "Super humanos [Capítulo 258]",
-			"url": "https://zonaolympus.9thclassresult2026.com/series/comic-super-humanos-20261121-080156022/capitulo/258",
-			"date_published": "2026-11-20T22:26:51.000Z"
 		}
 	]
 }
